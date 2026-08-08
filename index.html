@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Girl Power is a digital support and guidance platform for girls and young women in Arab communities.">
+
+    <title>Girl Power | Digital Support & Guidance</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header class="navbar">
+
+    <a href="#home" class="logo">
+        Girl Power
+    </a>
+
+    <nav id="mainNav">
+
+        <a href="#home" data-i18n="navHome">Home</a>
+
+        <a href="#explore" data-i18n="navExplore">Explore</a>
+
+        <a href="#assistant" data-i18n="navAssistant">
+            Support Assistant
+        </a>
+
+        <a href="#toolkit" data-i18n="navToolkit">
+            Toolkit
+        </a>
+
+        <a href="#resources" data-i18n="navResources">
+            Resources
+        </a>
+
+        <a href="#about" data-i18n="navAbout">
+            About
+        </a>
+
+    </nav>
+
+    <button
+        id="languageButton"
+        class="language-button"
+        aria-label="Change language">
+        AR
+    </button>
+
+</header>
+
+
+<main>
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="eyebrow"
+           data-i18n="heroEyebrow">
+            DIGITAL SUPPORT FOR GIRLS & WOMEN
+        </p>
+
+        <h1>
+            <span data-i18n="heroTitle">
+                You don't have to
+            </span>
+
+            <span class="highlight"
+                  data-i18n="heroTitleHighlight">
+                figure everything out alone.
+            </span>
+        </h1>
+
+        <p class="hero-description"
+           data-i18n="heroDescription">
+            Girl Power is a digital space helping girls and young women understand what they're experiencing, explore supportive strategies, and discover pathways toward trusted help.
+        </p>
+
+        <div class="hero-buttons">
+
+            <button
+                class="primary-button"
+                id="startExploringButton"
+                data-i18n="startExploring">
+                Start Exploring
+            </button>
+
+            <button
+                class="secondary-button"
+                id="openAssistantButton"
+                data-i18n="talkToAssistant">
+                Talk to Lamar
+            </button>
+
+        </div>
+
+        <div class="hero-note">
+
+            <span>✓</span>
+
+            <p data-i18n="heroNote">
+                Educational support • Bilingual • Designed with safety in mind
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="hero-circle">
+
+            <div class="hero-card main-hero-card">
+
+                <div class="hero-card-icon">
+                    ✦
+                </div>
+
+                <h3 data-i18n="heroCardTitle">
+                    A space to understand
+                </h3>
+
+                <p data-i18n="heroCardText">
+                    Explore what you're experiencing and find supportive next steps.
+                </p>
+
+            </div>
+
+            <div class="floating-card floating-one">
+                💜
+                <span data-i18n="floatingOne">
+                    You're not alone
+                </span>
+            </div>
+
+            <div class="floating-card floating-two">
+                🌱
+                <span data-i18n="floatingTwo">
+                    One step at a time
+                </span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     EXPLORE
+========================= -->
+
+<section id="explore" class="section">
+
+    <div class="section-heading">
+
+        <p class="eyebrow"
+           data-i18n="exploreEyebrow">
+            EXPLORE
+        </p>
+
+        <h2 data-i18n="exploreTitle">
+            What are you experiencing?
+        </h2>
+
+        <p data-i18n="exploreDescription">
+            Choose the topic that feels closest to what you're experiencing right now.
+        </p>
+
+    </div>
+
+
+    <div class="topic-grid">
+
+        <button class="topic-card" data-topic="academic">
+
+            <div class="topic-icon">📚</div>
+
+            <h3 data-i18n="academicTitle">
+                Academic Pressure
+            </h3>
+
+            <p data-i18n="academicDescription">
+                Feeling overwhelmed by school, exams, or expectations.
+            </p>
+
+            <span class="card-arrow">→</span>
+
+        </button>
+
+
+        <button class="topic-card" data-topic="stress">
+
+            <div class="topic-icon">🌿</div>
+
+            <h3 data-i18n="stressTitle">
+                Stress & Overwhelm
+            </h3>
+
+            <p data-i18n="stressDescription">
+                When everything starts feeling like too much.
+            </p>
+
+            <span class="card-arrow">→</span>
+
+        </button>
+
+
+        <button class="topic-card" data-topic="social">
+
+            <div class="topic-icon">🤝</div>
+
+            <h3 data-i18n="socialTitle">
+                Social Pressure
+            </h3>
+
+            <p data-i18n="socialDescription">
+                Dealing with expectations from friends or society.
+            </p>
+
+            <span class="card-arrow">→</span>
+
+        </button>
+
+
+        <button class="topic-card" data-topic="bullying">
+
+            <div class="topic-icon">💬</div>
+
+            <h3 data-i18n="bullyingTitle">
+                Bullying
+            </h3>
+
+            <p data-i18n="bullyingDescription">
+                Understanding bullying and finding ways to seek support.
+            </p>
+
+            <span class="card-arrow">→</span>
+
+        </button>
+
+
+        <button class="topic-card" data-topic="family">
+
+            <div class="topic-icon">🏠</div>
+
+            <h3 data-i18n="familyTitle">
+                Family Pressure
+            </h3>
+
+            <p data-i18n="familyDescription">
+                Managing expectations and difficult conversations.
+            </p>
+
+            <span class="card-arrow">→</span>
+
+        </button>
+
+
+        <button class="topic-card" data-topic="confidence">
+
+            <div class="topic-icon">✨</div>
+
+            <h3 data-i18n="confidenceTitle">
+                Confidence
+            </h3>
+
+            <p data-i18n="confidenceDescription">
+                Building healthy confidence and self-belief.
+            </p>
+
+            <span class="card-arrow">→</span>
+
+        </button>
+
+
+        <button class="topic-card" data-topic="relationships">
+
+            <div class="topic-icon">💛</div>
+
+            <h3 data-i18n="relationshipsTitle">
+                Relationships
+            </h3>
+
+            <p data-i18n="relationshipsDescription">
+                Learning about communication, respect, and boundaries.
+            </p>
+
+            <span class="card-arrow">→</span>
+
+        </button>
+
+
+        <button class="topic-card" data-topic="isolation">
+
+            <div class="topic-icon">🌎</div>
+
+            <h3 data-i18n="isolationTitle">
+                Feeling Isolated
+            </h3>
+
+            <p data-i18n="isolationDescription">
+                Finding ways to reconnect with people and support.
+            </p>
+
+            <span class="card-arrow">→</span>
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     HOW IT WORKS
+========================= -->
+
+<section class="section how-it-works">
+
+    <div class="section-heading">
+
+        <p class="eyebrow"
+           data-i18n="howEyebrow">
+            HOW IT WORKS
+        </p>
+
+        <h2 data-i18n="howTitle">
+            Understand. Support. Guide. Connect.
+        </h2>
+
+    </div>
+
+
+    <div class="steps">
+
+        <div class="step">
+
+            <span>01</span>
+
+            <h3 data-i18n="understandTitle">
+                Understand
+            </h3>
+
+            <p data-i18n="understandText">
+                Explore what you're experiencing and learn more about it.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <span>02</span>
+
+            <h3 data-i18n="supportTitle">
+                Support
+            </h3>
+
+            <p data-i18n="supportText">
+                Discover practical strategies that may help.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <span>03</span>
+
+            <h3 data-i18n="guideTitle">
+                Guide
+            </h3>
+
+            <p data-i18n="guideText">
+                Find out what type of support might be appropriate.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <span>04</span>
+
+            <h3 data-i18n="connectTitle">
+                Connect
+            </h3>
+
+            <p data-i18n="connectText">
+                Find trusted resources and pathways toward further help.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     LAMAR ASSISTANT
+========================= -->
+
+<section id="assistant" class="section assistant-section">
+
+    <div class="assistant-info">
+
+        <p class="eyebrow"
+           data-i18n="assistantEyebrow">
+            AI-ASSISTED SUPPORT
+        </p>
+
+        <h2 data-i18n="assistantTitle">
+            Start with a conversation.
+        </h2>
+
+        <p data-i18n="assistantDescription">
+            Lamar is designed to help users explore what they're experiencing, learn about possible support strategies, and identify appropriate next steps.
+        </p>
+
+        <div class="assistant-features">
+
+            <div>
+                <span>✓</span>
+                <p data-i18n="assistantFeature1">
+                    Supportive and non-judgmental
+                </p>
+            </div>
+
+            <div>
+                <span>✓</span>
+                <p data-i18n="assistantFeature2">
+                    Available in English and Arabic
+                </p>
+            </div>
+
+            <div>
+                <span>✓</span>
+                <p data-i18n="assistantFeature3">
+                    Designed to encourage trusted human support
+                </p>
+            </div>
+
+        </div>
+
+        <button
+            class="primary-button"
+            id="assistantOpenButton"
+            data-i18n="openAssistant">
+            Open Lamar
+        </button>
+
+    </div>
+
+
+    <div class="assistant-card">
+
+        <div class="assistant-header">
+
+            <div class="assistant-avatar">
+                L
+            </div>
+
+            <div>
+
+                <strong>Lamar</strong>
+
+                <small data-i18n="assistantRole">
+                    Support & Guidance Assistant
+                </small>
+
+            </div>
+
+            <div class="online-dot"></div>
+
+        </div>
+
+
+        <div class="chat-preview">
+
+            <div class="message assistant-message"
+                 data-i18n="assistantMessage">
+                Hi. I'm Lamar. I'm here to help you explore what's been on your mind.
+            </div>
+
+            <div class="message user-message"
+                 data-i18n="userMessage">
+                I've been feeling overwhelmed with school lately.
+            </div>
+
+            <div class="message assistant-message"
+                 data-i18n="assistantResponse">
+                Let's take it one step at a time. We can explore what's making things feel overwhelming.
+            </div>
+
+        </div>
+
+        <div class="fake-input">
+
+            <span data-i18n="inputPlaceholder">
+                Start a conversation...
+            </span>
+
+            <span>➤</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     TOOLKIT
+========================= -->
+
+<section id="toolkit" class="section toolkit-section">
+
+    <div class="section-heading">
+
+        <p class="eyebrow"
+           data-i18n="toolkitEyebrow">
+            TOOLKIT
+        </p>
+
+        <h2 data-i18n="toolkitTitle">
+            Small tools for difficult moments.
+        </h2>
+
+        <p data-i18n="toolkitDescription">
+            Explore simple activities designed to help you pause, reflect, and decide on a next step.
+        </p>
+
+    </div>
+
+
+    <div class="toolkit-grid">
+
+        <button class="tool-card" data-tool="reset">
+
+            <div class="tool-icon">🌱</div>
+
+            <h3 data-i18n="resetTitle">
+                60-Second Reset
+            </h3>
+
+            <p data-i18n="resetText">
+                Take a short guided pause when everything feels overwhelming.
+            </p>
+
+            <span data-i18n="tryTool">
+                Try it →
+            </span>
+
+        </button>
+
+
+        <button class="tool-card" data-tool="reflection">
+
+            <div class="tool-icon">📝</div>
+
+            <h3 data-i18n="reflectionTitle">
+                Reflection
+            </h3>
+
+            <p data-i18n="reflectionText">
+                Put your thoughts into words and identify what matters most right now.
+            </p>
+
+            <span data-i18n="tryTool">
+                Try it →
+            </span>
+
+        </button>
+
+
+        <button class="tool-card" data-tool="study">
+
+            <div class="tool-icon">📖</div>
+
+            <h3 data-i18n="studyTitle">
+                Study Reset
+            </h3>
+
+            <p data-i18n="studyText">
+                Break a stressful study session into smaller manageable steps.
+            </p>
+
+            <span data-i18n="tryTool">
+                Try it →
+            </span>
+
+        </button>
+
+
+        <button class="tool-card" data-tool="conversation">
+
+            <div class="tool-icon">💬</div>
+
+            <h3 data-i18n="conversationTitle">
+                Conversation Planner
+            </h3>
+
+            <p data-i18n="conversationText">
+                Prepare for a difficult conversation with someone you trust.
+            </p>
+
+            <span data-i18n="tryTool">
+                Try it →
+            </span>
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     RESOURCES
+========================= -->
+
+<section id="resources" class="section resources-section">
+
+    <div class="section-heading">
+
+        <p class="eyebrow"
+           data-i18n="resourcesEyebrow">
+            RESOURCES
+        </p>
+
+        <h2 data-i18n="resourcesTitle">
+            Information you can come back to.
+        </h2>
+
+        <p data-i18n="resourcesDescription">
+            Clear educational information about support, communication, boundaries, and seeking help.
+        </p>
+
+    </div>
+
+
+    <div class="resource-list">
+
+        <article class="resource-card">
+
+            <div class="resource-number">
+                01
+            </div>
+
+            <div>
+
+                <h3 data-i18n="resource1Title">
+                    Understanding your feelings
+                </h3>
+
+                <p data-i18n="resource1Text">
+                    Learn how emotions can affect thoughts, decisions, relationships, and everyday life.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <article class="resource-card">
+
+            <div class="resource-number">
+                02
+            </div>
+
+            <div>
+
+                <h3 data-i18n="resource2Title">
+                    Talking to someone you trust
+                </h3>
+
+                <p data-i18n="resource2Text">
+                    Ideas for starting a conversation with a trusted adult, friend, teacher, counselor, or family member.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <article class="resource-card">
+
+            <div class="resource-number">
+                03
+            </div>
+
+            <div>
+
+                <h3 data-i18n="resource3Title">
+                    Knowing when to seek more support
+                </h3>
+
+                <p data-i18n="resource3Text">
+                    General guidance about situations where speaking with a qualified professional may be helpful.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <article class="resource-card">
+
+            <div class="resource-number">
+                04
+            </div>
+
+            <div>
+
+                <h3 data-i18n="resource4Title">
+                    Healthy communication & boundaries
+                </h3>
+
+                <p data-i18n="resource4Text">
+                    Learn about respectful communication, personal boundaries, and asking for support.
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section id="about" class="section about-section">
+
+    <div class="about-content">
+
+        <p class="eyebrow"
+           data-i18n="aboutEyebrow">
+            ABOUT GIRL POWER
+        </p>
+
+        <h2 data-i18n="aboutTitle">
+            Technology that helps people find support.
+        </h2>
+
+        <p data-i18n="aboutText1">
+            Girl Power was designed around a simple idea: finding information and knowing where to turn should be easier.
+        </p>
+
+        <p data-i18n="aboutText2">
+            The platform focuses on common challenges experienced by girls and young women and combines educational information, practical digital tools, and AI-assisted guidance.
+        </p>
+
+    </div>
+
+
+    <div class="about-points">
+
+        <div>
+            <strong>01</strong>
+            <span data-i18n="aboutPoint1">
+                Accessible
+            </span>
+        </div>
+
+        <div>
+            <strong>02</strong>
+            <span data-i18n="aboutPoint2">
+                Bilingual
+            </span>
+        </div>
+
+        <div>
+            <strong>03</strong>
+            <span data-i18n="aboutPoint3">
+                Educational
+            </span>
+        </div>
+
+        <div>
+            <strong>04</strong>
+            <span data-i18n="aboutPoint4">
+                Safety-focused
+            </span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="footer-brand">
+
+        <h3>Girl Power</h3>
+
+        <p data-i18n="footerDescription">
+            A digital support and guidance platform designed for girls and young women in Arab communities.
+        </p>
+
+    </div>
+
+
+    <div class="footer-disclaimer">
+
+        <strong data-i18n="disclaimerTitle">
+            Important
+        </strong>
+
+        <p data-i18n="disclaimer">
+            Girl Power provides general educational information and guidance. It does not diagnose conditions or replace professional medical or psychological care.
+        </p>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 Girl Power
+    </p>
+
+</footer>
+
+</main>
+
+
+<!-- =========================
+     TOPIC MODAL
+========================= -->
+
+<div id="topicModal" class="modal">
+
+    <div class="modal-content">
+
+        <button
+            class="modal-close"
+            id="closeTopicModal">
+            ×
+        </button>
+
+        <div id="topicModalContent"></div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     TOOL MODAL
+========================= -->
+
+<div id="toolModal" class="modal">
+
+    <div class="modal-content">
+
+        <button
+            class="modal-close"
+            id="closeToolModal">
+            ×
+        </button>
+
+        <div id="toolModalContent"></div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     LAMAR CHAT MODAL
+========================= -->
+
+<div id="chatModal" class="modal">
+
+    <div class="chat-window">
+
+        <div class="chat-top">
+
+            <div class="assistant-header">
+
+                <div class="assistant-avatar">
+                    L
+                </div>
+
+                <div>
+
+                    <strong>Lamar</strong>
+
+                    <small data-i18n="assistantRole">
+                        Support & Guidance Assistant
+                    </small>
+
+                </div>
+
+                <div class="online-dot"></div>
+
+            </div>
+
+            <button
+                class="modal-close"
+                id="closeChatModal">
+                ×
+            </button>
+
+        </div>
+
+
+        <div id="chatMessages" class="chat-messages">
+
+            <div class="message assistant-message"
+                 data-i18n="chatWelcome">
+                Hi, I'm Lamar. You can tell me what's been on your mind, and we can explore it together.
+            </div>
+
+        </div>
+
+
+        <div class="suggestion-row">
+
+            <button class="suggestion-button"
+                    data-message="I'm feeling stressed">
+                <span data-i18n="suggestionStress">
+                    I'm feeling stressed
+                </span>
+            </button>
+
+            <button class="suggestion-button"
+                    data-message="I'm struggling with school">
+                <span data-i18n="suggestionSchool">
+                    School is overwhelming
+                </span>
+            </button>
+
+            <button class="suggestion-button"
+                    data-message="I feel alone">
+                <span data-i18n="suggestionAlone">
+                    I feel alone
+                </span>
+            </button>
+
+        </div>
+
+
+        <form id="chatForm" class="chat-input">
+
+            <input
+                id="chatInput"
+                type="text"
+                autocomplete="off"
+                data-i18n-placeholder="chatPlaceholder"
+                placeholder="Write a message...">
+
+            <button type="submit">
+                ➤
+            </button>
+
+        </form>
+
+        <p class="chat-disclaimer"
+           data-i18n="chatDisclaimer">
+            Lamar is an educational support tool and does not replace a qualified professional.
+        </p>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
